@@ -1,6 +1,26 @@
 {
  "herramientas": [
   {
+   "id": "wow-le-a-las-ventanas-de-todo-tu-pc",
+   "tipo": "juego",
+   "nombre": "WOW LEÍA LAS VENTANAS DE TODO TU PC",
+   "url": "https://www.schneier.com/blog/archives/2005/10/blizzard_entert.html",
+   "detalle": "Schneier on Security",
+   "fuentes": [
+    {
+     "medio": "EFF Deeplinks",
+     "titulo": "A New Gaming Feature: Spyware",
+     "url": "https://www.eff.org/deeplinks/2005/10/new-gaming-feature-spyware"
+    }
+   ],
+   "que": "Blizzard Entertainment Uses Spyware to Verify EULA Compliance",
+   "repo": "",
+   "descripcion": "",
+   "origen": "Trainbloom Game hacking",
+   "fecha": "2026-11-29T15:43:33+00:00",
+   "tema": "wow-leia-las-ventanas-de-todo-tu-pc-b20479"
+  },
+  {
    "id": "airgorah",
    "tipo": "herramienta",
    "nombre": "airgorah",
@@ -188,5 +208,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-11-26T12:07:13+00:00"
+ "actualizado": "2026-11-29T15:43:33+00:00"
 }
