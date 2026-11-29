@@ -1,6 +1,26 @@
 {
  "herramientas": [
   {
+   "id": "los-mods-de-minecraft-que-te-vaciaban-la-cartera",
+   "tipo": "juego",
+   "nombre": "LOS MODS DE MINECRAFT QUE TE VACIABAN LA CARTERA",
+   "url": "https://www.bitdefender.com/en-us/blog/labs/infected-minecraft-mods-lead-to-multi-stage-multi-platform-infostealer-malware",
+   "detalle": "Bitdefender Labs",
+   "fuentes": [
+    {
+     "medio": "BleepingComputer",
+     "titulo": "New Fractureiser malware used CurseForge Minecraft mods to infect Windows, Linux",
+     "url": "https://www.bleepingcomputer.com/news/security/new-fractureiser-malware-used-curseforge-minecraft-mods-to-infect-windows-linux/"
+    }
+   ],
+   "que": "Infected Minecraft Mods Lead to Multi-Stage, Multi-Platform Infostealer Malware",
+   "repo": "",
+   "descripcion": "",
+   "origen": "Trainbloom Game hacking",
+   "fecha": "2026-11-29T15:47:20+00:00",
+   "tema": "los-mods-de-minecraft-que-te-vaciaban-la-cartera-b6418c"
+  },
+  {
    "id": "la-ia-de-valve-que-caza-aimbots-en-cs-go",
    "tipo": "juego",
    "nombre": "LA IA DE VALVE QUE CAZA AIMBOTS EN CS:GO",
@@ -228,5 +248,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-11-29T15:45:23+00:00"
+ "actualizado": "2026-11-29T15:47:20+00:00"
 }
