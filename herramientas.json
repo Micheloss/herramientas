@@ -1,6 +1,31 @@
 {
  "herramientas": [
   {
+   "id": "sony-us-siempre-el-mismo-n-mero-aleatorio",
+   "tipo": "juego",
+   "nombre": "SONY USÓ SIEMPRE EL MISMO NÚMERO ALEATORIO",
+   "url": "https://www.theregister.com/software/2010/12/30/playstation-3-code-signing-cracked/1322317",
+   "detalle": "The Register",
+   "fuentes": [
+    {
+     "medio": "root labs rdist (Nate Lawson)",
+     "titulo": "DSA requirements for random k value",
+     "url": "https://rdist.root.org/2010/11/19/dsa-requirements-for-random-k-value/"
+    },
+    {
+     "medio": "Engadget",
+     "titulo": "Hackers obtain PS3 private cryptography key due to epic programming fail?",
+     "url": "https://www.engadget.com/2010-12-29-hackers-obtain-ps3-private-cryptography-key-due-to-epic-programm.html"
+    }
+   ],
+   "que": "PS3 jailbreak hack",
+   "repo": "",
+   "descripcion": "",
+   "origen": "Trainbloom Game hacking",
+   "fecha": "2026-11-29T15:49:48+00:00",
+   "tema": "sony-uso-siempre-el-mismo-numero-aleatorio-e704ad"
+  },
+  {
    "id": "los-mods-de-minecraft-que-te-vaciaban-la-cartera",
    "tipo": "juego",
    "nombre": "LOS MODS DE MINECRAFT QUE TE VACIABAN LA CARTERA",
@@ -248,5 +273,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-11-29T15:47:20+00:00"
+ "actualizado": "2026-11-29T15:49:48+00:00"
 }
