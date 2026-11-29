@@ -1,6 +1,20 @@
 {
  "herramientas": [
   {
+   "id": "la-casita-de-chocolate-que-enga-a-a-la-ia-hacker",
+   "tipo": "articulo",
+   "nombre": "La casita de chocolate que engaña a la IA hacker",
+   "url": "https://arxiv.org/abs/2611.07611",
+   "detalle": "arXiv",
+   "fuentes": [],
+   "que": "[2611.07611] A Gingerbread House for LLM Agents: Source-Planned Honeypots That Lure Autonomous Attackers into an Isolated Shadow",
+   "repo": "",
+   "descripcion": "",
+   "origen": "Shorts Trainbloom",
+   "fecha": "2026-11-29T15:56:16+00:00",
+   "tema": "la-casita-de-chocolate-que-engana-a-la-ia-hacker-c87e72"
+  },
+  {
    "id": "spyro-saboteaba-a-los-piratas-sin-que-se-dieran-cuenta",
    "tipo": "juego",
    "nombre": "SPYRO SABOTEABA A LOS PIRATAS SIN QUE SE DIERAN CUENTA",
@@ -293,5 +307,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-11-29T15:51:58+00:00"
+ "actualizado": "2026-11-29T15:56:16+00:00"
 }
