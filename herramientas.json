@@ -1,6 +1,20 @@
 {
  "herramientas": [
   {
+   "id": "7-neuronas-bastan-para-convertir-tu-ia-en-esp-a",
+   "tipo": "articulo",
+   "nombre": "7 neuronas bastan para convertir tu IA en espía",
+   "url": "https://arxiv.org/abs/2611.15118",
+   "detalle": "arXiv (Microsoft Research y otros)",
+   "fuentes": [],
+   "que": "[2611.15118] Lazare, veni foras: Reprogramming Dormant Neurons to Backdoor AI Agents",
+   "repo": "",
+   "descripcion": "",
+   "origen": "Shorts Trainbloom",
+   "fecha": "2026-11-29T15:58:06+00:00",
+   "tema": "7-neuronas-bastan-para-convertir-tu-ia-en-espia-1ab700"
+  },
+  {
    "id": "la-casita-de-chocolate-que-enga-a-a-la-ia-hacker",
    "tipo": "articulo",
    "nombre": "La casita de chocolate que engaña a la IA hacker",
@@ -307,5 +321,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-11-29T15:56:16+00:00"
+ "actualizado": "2026-11-29T15:58:06+00:00"
 }
