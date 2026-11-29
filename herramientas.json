@@ -1,6 +1,26 @@
 {
  "herramientas": [
   {
+   "id": "la-ia-de-valve-que-caza-aimbots-en-cs-go",
+   "tipo": "juego",
+   "nombre": "LA IA DE VALVE QUE CAZA AIMBOTS EN CS:GO",
+   "url": "https://edgegap.com/blog/anti-cheat-deep-dive-counter-strike-global-offensive",
+   "detalle": "Edgegap",
+   "fuentes": [
+    {
+     "medio": "Beebom",
+     "titulo": "Valve Is Using Deep-Learning Algorithms to Find and Punish CS:GO Cheaters",
+     "url": "https://beebom.com/valve-deep-learning-punish-csgo-cheaters/"
+    }
+   ],
+   "que": "Anti Cheat Deep Dive - Counter-Strike: Global Offensive",
+   "repo": "",
+   "descripcion": "",
+   "origen": "Trainbloom Game hacking",
+   "fecha": "2026-11-29T15:45:23+00:00",
+   "tema": "la-ia-de-valve-que-caza-aimbots-en-cs-go-2a06ad"
+  },
+  {
    "id": "wow-le-a-las-ventanas-de-todo-tu-pc",
    "tipo": "juego",
    "nombre": "WOW LEÍA LAS VENTANAS DE TODO TU PC",
@@ -208,5 +228,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-11-29T15:43:33+00:00"
+ "actualizado": "2026-11-29T15:45:23+00:00"
 }
