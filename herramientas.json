@@ -1,6 +1,20 @@
 {
  "herramientas": [
   {
+   "id": "el-parche-que-te-protege-ense-a-a-la-ia-a-atacarte",
+   "tipo": "articulo",
+   "nombre": "El parche que te protege enseña a la IA a atacarte",
+   "url": "https://arxiv.org/abs/2611.10723",
+   "detalle": "arXiv (cs.CR)",
+   "fuentes": [],
+   "que": "CyberBinGym: Can AI Agents Turn Binary Patches into Real Exploits?",
+   "repo": "",
+   "descripcion": "",
+   "origen": "Shorts Trainbloom",
+   "fecha": "2026-11-29T16:00:09+00:00",
+   "tema": "el-parche-que-te-protege-ensena-a-la-ia-a-atacarte-12b3fa"
+  },
+  {
    "id": "7-neuronas-bastan-para-convertir-tu-ia-en-esp-a",
    "tipo": "articulo",
    "nombre": "7 neuronas bastan para convertir tu IA en espía",
@@ -321,5 +335,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-11-29T15:58:06+00:00"
+ "actualizado": "2026-11-29T16:00:09+00:00"
 }
