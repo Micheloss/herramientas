@@ -1,6 +1,26 @@
 {
  "herramientas": [
   {
+   "id": "spyro-saboteaba-a-los-piratas-sin-que-se-dieran-cuenta",
+   "tipo": "juego",
+   "nombre": "SPYRO SABOTEABA A LOS PIRATAS SIN QUE SE DIERAN CUENTA",
+   "url": "https://www.gamedeveloper.com/business/keeping-the-pirates-at-bay",
+   "detalle": "Gamasutra / Game Developer",
+   "fuentes": [
+    {
+     "medio": "Vida Extra",
+     "titulo": "Cómo los creadores de Marvel's Spider-Man convirtieron a Spyro the Dragon en un sistema anticopia troll",
+     "url": "https://www.vidaextra.com/juegos-retro/como-creadores-marvels-spider-man-convirtieron-a-spyro-the-dragon-sistema-anticopia-troll-playstation"
+    }
+   ],
+   "que": "Keeping the Pirates at Bay",
+   "repo": "",
+   "descripcion": "",
+   "origen": "Trainbloom Game hacking",
+   "fecha": "2026-11-29T15:51:58+00:00",
+   "tema": "spyro-saboteaba-a-los-piratas-sin-que-se-dieran-cuenta-c38164"
+  },
+  {
    "id": "sony-us-siempre-el-mismo-n-mero-aleatorio",
    "tipo": "juego",
    "nombre": "SONY USÓ SIEMPRE EL MISMO NÚMERO ALEATORIO",
@@ -273,5 +293,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-11-29T15:49:48+00:00"
+ "actualizado": "2026-11-29T15:51:58+00:00"
 }
