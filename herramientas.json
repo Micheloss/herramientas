@@ -1,6 +1,20 @@
 {
  "herramientas": [
   {
+   "id": "ios-noir",
+   "tipo": "herramienta",
+   "nombre": "iOS-NOIR",
+   "url": "https://github.com/arnold117/iOS-NOIR",
+   "detalle": "",
+   "fuentes": [],
+   "que": "Audita qué filtra tu iPhone sin hacerle jailbreak",
+   "repo": "arnold117/iOS-NOIR",
+   "descripcion": "No-jailbreak iOS privacy, entitlement, sandbox & telemetry forensic auditor (inspired by Verlintas/NOIR)",
+   "origen": "Trainbloom GitHub",
+   "fecha": "2026-12-01T11:06:20+00:00",
+   "tema": "audita-que-filtra-tu-iphone-sin-hacerle-jailbreak-e30262"
+  },
+  {
    "id": "nod",
    "tipo": "herramienta",
    "nombre": "nod",
@@ -363,5 +377,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-11-29T16:04:57+00:00"
+ "actualizado": "2026-12-01T11:06:20+00:00"
 }
