@@ -1,6 +1,20 @@
 {
  "herramientas": [
   {
+   "id": "mika",
+   "tipo": "herramienta",
+   "nombre": "Mika",
+   "url": "https://github.com/wangzan101/Mika",
+   "detalle": "",
+   "fuentes": [],
+   "que": "Un agente que usa las apps de tu Android por ti",
+   "repo": "wangzan101/Mika",
+   "descripcion": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+   "origen": "Trainbloom GitHub",
+   "fecha": "2026-12-01T11:09:54+00:00",
+   "tema": "un-agente-que-usa-las-apps-de-tu-android-por-ti-70a4a9"
+  },
+  {
    "id": "ios-noir",
    "tipo": "herramienta",
    "nombre": "iOS-NOIR",
@@ -377,5 +391,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-12-01T11:06:20+00:00"
+ "actualizado": "2026-12-01T11:09:54+00:00"
 }
