@@ -1,6 +1,20 @@
 {
  "herramientas": [
   {
+   "id": "veil",
+   "tipo": "herramienta",
+   "nombre": "veil",
+   "url": "https://github.com/lemonadesaltbagel/veil",
+   "detalle": "",
+   "fuentes": [],
+   "que": "Que tu agente de IA nunca vea datos reales de clientes",
+   "repo": "lemonadesaltbagel/veil",
+   "descripcion": "Local privacy proxy for AI coding agents. Keep PII and secrets out of LLMs with deterministic pseudonymization.",
+   "origen": "Trainbloom GitHub",
+   "fecha": "2026-12-01T11:11:56+00:00",
+   "tema": "que-tu-agente-de-ia-nunca-vea-datos-reales-de-clientes-fbfc21"
+  },
+  {
    "id": "mika",
    "tipo": "herramienta",
    "nombre": "Mika",
@@ -391,5 +405,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-12-01T11:09:54+00:00"
+ "actualizado": "2026-12-01T11:11:56+00:00"
 }
