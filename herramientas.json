@@ -1,6 +1,20 @@
 {
  "herramientas": [
   {
+   "id": "flyover-scrub",
+   "tipo": "herramienta",
+   "nombre": "flyover-scrub",
+   "url": "https://github.com/lizTheDeveloper/flyover-scrub",
+   "detalle": "",
+   "fuentes": [],
+   "que": "Borra el sonido de aviones que revela dónde grabaste",
+   "repo": "lizTheDeveloper/flyover-scrub",
+   "descripcion": "Remove aircraft Doppler signatures from audio/video so recordings can't be geolocated from flyovers. Includes a reference attack scorer to measure it.",
+   "origen": "Trainbloom GitHub",
+   "fecha": "2026-12-06T09:38:25+00:00",
+   "tema": "borra-el-sonido-de-aviones-que-revela-donde-grabaste-c8e1fe"
+  },
+  {
    "id": "google-suelta-un-enjambre-de-ias-contra-gemini",
    "tipo": "articulo",
    "nombre": "Google suelta un enjambre de IAs contra Gemini",
@@ -475,5 +489,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-12-06T09:35:42+00:00"
+ "actualizado": "2026-12-06T09:38:25+00:00"
 }
