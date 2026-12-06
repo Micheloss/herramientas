@@ -1,6 +1,20 @@
 {
  "herramientas": [
   {
+   "id": "la-ia-hacker-contra-otra-ia-que-se-defiende",
+   "tipo": "articulo",
+   "nombre": "La IA hacker, contra otra IA que se defiende",
+   "url": "https://arxiv.org/abs/2610.19005",
+   "detalle": "arXiv",
+   "fuentes": [],
+   "que": "[2610.19005] CyberArena: Benchmarking AI Agents in Live Symmetric Attack-and-Defense Combat",
+   "repo": "",
+   "descripcion": "",
+   "origen": "Shorts Trainbloom",
+   "fecha": "2026-12-06T09:26:23+00:00",
+   "tema": "la-ia-hacker-contra-otra-ia-que-se-defiende-049852"
+  },
+  {
    "id": "veil",
    "tipo": "herramienta",
    "nombre": "veil",
@@ -405,5 +419,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-12-01T11:11:56+00:00"
+ "actualizado": "2026-12-06T09:26:23+00:00"
 }
