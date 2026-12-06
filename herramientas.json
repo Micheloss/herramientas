@@ -1,6 +1,20 @@
 {
  "herramientas": [
   {
+   "id": "google-suelta-un-enjambre-de-ias-contra-gemini",
+   "tipo": "articulo",
+   "nombre": "Google suelta un enjambre de IAs contra Gemini",
+   "url": "https://arxiv.org/abs/2611.11861",
+   "detalle": "arXiv (Google DeepMind)",
+   "fuentes": [],
+   "que": "[2611.11861] Scaling Adaptive Prompt Injection Attacks with Agent Swarms",
+   "repo": "",
+   "descripcion": "",
+   "origen": "Shorts Trainbloom",
+   "fecha": "2026-12-06T09:35:42+00:00",
+   "tema": "google-suelta-un-enjambre-de-ias-contra-gemini-429df7"
+  },
+  {
    "id": "la-ia-copia-tus-bugs-aunque-sabe-que-lo-son",
    "tipo": "articulo",
    "nombre": "La IA copia tus bugs aunque sabe que lo son",
@@ -461,5 +475,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-12-06T09:31:48+00:00"
+ "actualizado": "2026-12-06T09:35:42+00:00"
 }
