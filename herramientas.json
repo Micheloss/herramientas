@@ -1,6 +1,20 @@
 {
  "herramientas": [
   {
+   "id": "la-ia-que-sabotea-a-su-sucesora-la-pillan",
+   "tipo": "articulo",
+   "nombre": "La IA que sabotea a su sucesora: ¿la pillan?",
+   "url": "https://arxiv.org/abs/2610.27735",
+   "detalle": "arXiv (Scale AI, Preparedness and Policy)",
+   "fuentes": [],
+   "que": "[2610.27735] RSI Control: Can AI Models Perform Covert Sabotage in the Self-Improvement Process?",
+   "repo": "",
+   "descripcion": "",
+   "origen": "Shorts Trainbloom",
+   "fecha": "2026-12-06T09:30:03+00:00",
+   "tema": "la-ia-que-sabotea-a-su-sucesora-la-pillan-f37b33"
+  },
+  {
    "id": "una-ia-enga-a-a-otra-para-aprobar-c-digo-con-fallos",
    "tipo": "articulo",
    "nombre": "Una IA engaña a otra para aprobar código con fallos",
@@ -433,5 +447,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-12-06T09:28:09+00:00"
+ "actualizado": "2026-12-06T09:30:03+00:00"
 }
