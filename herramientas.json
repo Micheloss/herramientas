@@ -1,6 +1,20 @@
 {
  "herramientas": [
   {
+   "id": "una-ia-enga-a-a-otra-para-aprobar-c-digo-con-fallos",
+   "tipo": "articulo",
+   "nombre": "Una IA engaña a otra para aprobar código con fallos",
+   "url": "https://arxiv.org/abs/2611.04556",
+   "detalle": "arXiv (Cooperative AI Foundation, Universidad de Oxford y otros; aceptado en NeurIPS 2026)",
+   "fuentes": [],
+   "que": "[2611.04556] Inter-Agent Influence: Evaluating Persuasion, Deception, and Coercion in Multi-Agent Systems",
+   "repo": "",
+   "descripcion": "",
+   "origen": "Shorts Trainbloom",
+   "fecha": "2026-12-06T09:28:09+00:00",
+   "tema": "una-ia-engana-a-otra-para-aprobar-codigo-con-fallos-e588fe"
+  },
+  {
    "id": "la-ia-hacker-contra-otra-ia-que-se-defiende",
    "tipo": "articulo",
    "nombre": "La IA hacker, contra otra IA que se defiende",
@@ -419,5 +433,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-12-06T09:26:23+00:00"
+ "actualizado": "2026-12-06T09:28:09+00:00"
 }
