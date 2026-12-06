@@ -1,6 +1,20 @@
 {
  "herramientas": [
   {
+   "id": "artex",
+   "tipo": "herramienta",
+   "nombre": "ARTEX",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "detalle": "",
+   "fuentes": [],
+   "que": "Un pentester autónomo con IA que guarda las pruebas",
+   "repo": "BaaRai/ARTEX",
+   "descripcion": "Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "origen": "Trainbloom GitHub",
+   "fecha": "2026-12-06T09:39:59+00:00",
+   "tema": "un-pentester-autonomo-con-ia-que-guarda-las-pruebas-4cf76e"
+  },
+  {
    "id": "flyover-scrub",
    "tipo": "herramienta",
    "nombre": "flyover-scrub",
@@ -489,5 +503,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-12-06T09:38:25+00:00"
+ "actualizado": "2026-12-06T09:39:59+00:00"
 }
