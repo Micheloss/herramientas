@@ -1,6 +1,20 @@
 {
  "herramientas": [
   {
+   "id": "la-ia-copia-tus-bugs-aunque-sabe-que-lo-son",
+   "tipo": "articulo",
+   "nombre": "La IA copia tus bugs aunque sabe que lo son",
+   "url": "https://arxiv.org/abs/2611.11455",
+   "detalle": "arXiv",
+   "fuentes": [],
+   "que": "[2611.11455] Coding Agents Propagate Vulnerabilities in Code Bases",
+   "repo": "",
+   "descripcion": "",
+   "origen": "Shorts Trainbloom",
+   "fecha": "2026-12-06T09:31:48+00:00",
+   "tema": "la-ia-copia-tus-bugs-aunque-sabe-que-lo-son-62fc61"
+  },
+  {
    "id": "la-ia-que-sabotea-a-su-sucesora-la-pillan",
    "tipo": "articulo",
    "nombre": "La IA que sabotea a su sucesora: ¿la pillan?",
@@ -447,5 +461,5 @@
    "tema": "el-cheat-de-warzone-que-te-hackeaba-a-ti-163f84"
   }
  ],
- "actualizado": "2026-12-06T09:30:03+00:00"
+ "actualizado": "2026-12-06T09:31:48+00:00"
 }
